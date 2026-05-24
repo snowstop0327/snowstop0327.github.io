@@ -1,0 +1,11 @@
+// GLightbox custom overrides
+.glightbox-container {
+  .gslide-image img {
+    max-height: 90vh;
+    object-fit: contain;
+  }
+}
+
+.glightbox-clean .gclose {
+  background-color: rgba(0, 0, 0, 0.6);
+}

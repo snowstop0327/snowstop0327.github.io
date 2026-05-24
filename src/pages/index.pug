@@ -1,0 +1,10 @@
+doctype html
+html(lang="zh-TW")
+  head
+    include ../partials/_head.pug
+  body(class="fixed-hide")
+    include ../partials/_header.pug
+    .wrapper
+      include ../content/index-content.html
+      include ../partials/_footer.pug
+    script(type="module" src="/js/main.js")
